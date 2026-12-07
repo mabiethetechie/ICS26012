@@ -10,7 +10,7 @@ Section: 3ITD
 | Palomera, Ralph Angelo | SCAN (Disk) |
 | Semana, Frincezz Aimber Joyce | FCFS – First-Come First-Served (CPU) |
 
-Repository link: **[ADD YOUR GITHUB/GITLAB LINK HERE]** (required by section 4.7 of the project guidelines)
+Repository link: https://github.com/mabiethetechie/ICS26012.git
 
 ---
 
